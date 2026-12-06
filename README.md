@@ -2,7 +2,7 @@
 
 Full-stack developer specializing in Python, Node.js, and DevOps. Building web systems, automation tools, interactive 3D websites, and practical solutions for diverse technical challenges.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-techinz.dev-blue)](https://techinz.dev)
+[![Website](https://img.shields.io/badge/Website-undetectedlabs.com-blue)](https://undetectedlabs.com)
 
 ## 🔧 Technical Expertise
 - 🤖 Automation & web parsing
